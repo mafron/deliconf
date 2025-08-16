@@ -1,0 +1,4 @@
+file1.txt,5
+nonexistent.txt,10
+subdir1/file3.txt,99
+subdir2/file4.txt,5
